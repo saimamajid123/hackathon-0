@@ -1,0 +1,14 @@
+{
+  "id": "req_20260227_025630_812279",
+  "action": "gmail",
+  "data": {
+    "to": "test@example.com",
+    "subject": "Test"
+  },
+  "status": "pending",
+  "submitted_at": "2026-02-27T02:56:30.637016",
+  "timeout_seconds": 3600,
+  "reviewer": null,
+  "reviewed_at": null,
+  "reason": null
+}

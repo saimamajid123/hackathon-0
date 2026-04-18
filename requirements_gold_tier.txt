@@ -1,0 +1,37 @@
+# Gold Tier Dependencies
+
+This file lists all external dependencies required for Gold Tier features.
+
+## Odoo MCP Server
+```bash
+pip install mcp httpx
+```
+
+Alternative (if httpx not available):
+```bash
+pip install mcp requests
+```
+
+## Twitter Post Skill
+```bash
+pip install tweepy
+```
+
+## Facebook + Instagram Skill
+```bash
+pip install requests
+```
+
+## Personal Tasks Skill
+No external dependencies required (uses Python standard library only).
+
+## Install All Gold Tier Dependencies
+```bash
+pip install mcp httpx tweepy requests
+```
+
+## Notes
+- The `mcp` library is required for MCP server implementations
+- `tweepy` is required for Twitter API v2 integration
+- `httpx` or `requests` for HTTP communication
+- All credentials should be set via environment variables or .env file

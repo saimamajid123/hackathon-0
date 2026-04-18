@@ -1,0 +1,16 @@
+{
+  "error_id": "ERR_20260330_010043_903069",
+  "timestamp": "2026-03-30T01:00:43.904346",
+  "error_type": "PermissionError",
+  "error_message": "Access denied to resource",
+  "source_file": "task_execution",
+  "source_function": "test_task",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\hacathon0\\.claude\\skills\\error-recovery\\test_error_recovery.py\", line 117, in test_handle_task_failure\n    raise PermissionError(\"Access denied to resource\")\nPermissionError: Access denied to resource\n",
+  "original_path": "N/A",
+  "moved_to": "N/A",
+  "retry_scheduled": true,
+  "retry_time": "2026-03-30T01:05:43.908546",
+  "retry_count": 1,
+  "resolved": false,
+  "resolved_at": null
+}

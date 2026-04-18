@@ -1,0 +1,145 @@
+{
+  "timestamp": "2026-04-07T01:42:38.334314",
+  "components": {
+    "odoo_mcp": {
+      "status": "FAIL",
+      "checks": [
+        {
+          "name": "server.py exists",
+          "status": "PASS"
+        },
+        {
+          "name": "__init__.py exists",
+          "status": "PASS"
+        },
+        {
+          "name": "Import modules",
+          "status": "FAIL",
+          "error": "No module named 'mcp.server'"
+        },
+        {
+          "name": ".env.example exists",
+          "status": "PASS"
+        },
+        {
+          "name": "config.yaml integration",
+          "status": "PASS"
+        }
+      ]
+    },
+    "twitter": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "post_tweet.py exists",
+          "status": "PASS"
+        },
+        {
+          "name": "SKILL.md exists",
+          "status": "PASS"
+        },
+        {
+          "name": "Import post_tweet",
+          "status": "PASS"
+        },
+        {
+          "name": "History file path",
+          "status": "INFO",
+          "path": "AI_Employee_Vault\\Reports\\Twitter_History.md"
+        },
+        {
+          "name": "config.yaml integration",
+          "status": "PASS"
+        }
+      ]
+    },
+    "social_meta": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "post_social.py exists",
+          "status": "PASS"
+        },
+        {
+          "name": "SKILL.md exists",
+          "status": "PASS"
+        },
+        {
+          "name": "Import functions",
+          "status": "PASS"
+        },
+        {
+          "name": "Log file path",
+          "status": "INFO",
+          "path": "logs\\social.log"
+        },
+        {
+          "name": "config.yaml integration",
+          "status": "PASS"
+        }
+      ]
+    },
+    "personal_tasks": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "AI_Employee_Vault/Personal exists",
+          "status": "PASS"
+        },
+        {
+          "name": "AI_Employee_Vault/Personal/Tasks exists",
+          "status": "PASS"
+        },
+        {
+          "name": "AI_Employee_Vault/Personal/Completed exists",
+          "status": "PASS"
+        },
+        {
+          "name": "AI_Employee_Vault/Personal/Reminders exists",
+          "status": "PASS"
+        },
+        {
+          "name": "AI_Employee_Vault/Personal/Reports exists",
+          "status": "PASS"
+        },
+        {
+          "name": "personal_tasks.py exists",
+          "status": "PASS"
+        },
+        {
+          "name": "SKILL.md exists",
+          "status": "PASS"
+        },
+        {
+          "name": "Import functions",
+          "status": "PASS"
+        },
+        {
+          "name": "config.yaml integration",
+          "status": "PASS"
+        }
+      ]
+    },
+    "scheduler_integration": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "Personal task reminders method",
+          "status": "PASS"
+        },
+        {
+          "name": "Personal weekly report method",
+          "status": "PASS"
+        },
+        {
+          "name": "Scheduler integration",
+          "status": "PASS"
+        },
+        {
+          "name": "Import Scheduler",
+          "status": "PASS"
+        }
+      ]
+    }
+  }
+}

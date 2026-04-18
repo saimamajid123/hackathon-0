@@ -1,0 +1,13 @@
+{
+  "action_type": "gmail",
+  "recipient": "test@example.com",
+  "subject": "Test Email",
+  "body": "This is a test email body.",
+  "requires_approval": true,
+  "submitted_at": "2026-02-26T03:00:41.024459",
+  "timeout_seconds": 3600,
+  "status": "approved",
+  "approved": true,
+  "reviewed_at": "2026-02-26T03:01:05.425549",
+  "reviewer": "manual_cli"
+}

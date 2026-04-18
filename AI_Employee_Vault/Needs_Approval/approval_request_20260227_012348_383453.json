@@ -1,0 +1,10 @@
+{
+  "action_type": "gmail",
+  "recipient": "test@example.com",
+  "subject": "Test Email from MCP Executor",
+  "body": "This is a test email sent by the MCP Executor skill to verify functionality.",
+  "requires_approval": true,
+  "submitted_at": "2026-02-27T01:23:48.383540",
+  "approved": true,
+  "status": "approved"
+}

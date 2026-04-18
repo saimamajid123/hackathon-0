@@ -1,0 +1,9 @@
+{
+  "action_type": "linkedin",
+  "message": "Testing the MCP Executor LinkedIn functionality",
+  "visibility": "PUBLIC",
+  "requires_approval": true,
+  "submitted_at": "2026-02-27T01:27:32.787705",
+  "approved": true,
+  "status": "approved"
+}

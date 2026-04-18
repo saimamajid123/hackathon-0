@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-0001",
+      "title": "Test Gold Tier Integration",
+      "category": "general",
+      "priority": "low",
+      "status": "pending",
+      "due_date": null
+    }
+  ],
+  "next_id": 2
+}

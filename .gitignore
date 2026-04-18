@@ -1,0 +1,260 @@
+# =============================================================================
+# AI Employee Vault - Git Ignore File
+# =============================================================================
+# This file prevents sensitive data and runtime artifacts from being synced.
+# CRITICAL: Never commit .env files, tokens, or session data!
+# =============================================================================
+
+# =============================================================================
+# SENSITIVE CREDENTIALS (NEVER SYNC)
+# =============================================================================
+
+# Environment variables with passwords
+.env
+.env.local
+.env.production
+.env.*.local
+AI_Employee_Vault/.env
+AI_Employee_Vault/.env.*
+
+# Token files
+*.token
+*.tokens
+tokens/
+*.key
+*.pem
+*.secret
+
+# Session data
+sessions/
+*.session
+*.sess
+session_data/
+
+# =============================================================================
+# PYTHON ARTIFACTS
+# =============================================================================
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# =============================================================================
+# RUNTIME TRACKING FILES (Local-only state)
+# =============================================================================
+
+.whatsapp_processed_ids
+.processed_files_tracking
+.task_planner_processed
+.scheduler.lock
+
+# =============================================================================
+# LOG FILES (Too large for git, may contain sensitive data)
+# =============================================================================
+
+# All log files
+*.log
+Logs/
+logs/
+ai_employee.log
+System_Log.md
+
+# Exception: Keep log structure but not content
+# (Logs are regenerated automatically)
+
+# =============================================================================
+# OS AND EDITOR FILES
+# =============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# =============================================================================
+# TEMPORARY AND ACCIDENTAL FILES
+# =============================================================================
+
+# Accidental command outputs
+$null
+echo
+mkdir
+Directory created or exists
+Directories created
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.temp
+
+# =============================================================================
+# CLOUD-SPECIFIC FILES (Don't sync between environments)
+# =============================================================================
+
+# Cloud deployment files
+ecosystem.config.js
+start.sh
+health_check.sh
+DEPLOYMENT_LINUX.md
+QUICK_REFERENCE.md
+.gitignore.linux
+
+# Local development files
+.env.example.local
+config.local.yaml
+
+# =============================================================================
+# AI EMPLOYEE VAULT - Work-Zone Architecture
+# =============================================================================
+
+# Sync vault structure and important files
+!AI_Employee_Vault/
+!AI_Employee_Vault/**/*.md
+!AI_Employee_Vault/**/*.json
+!AI_Employee_Vault/**/*.txt
+!AI_Employee_Vault/**/*.approved
+!AI_Employee_Vault/**/*.claimed
+!AI_Employee_Vault/**/*.sent
+!AI_Employee_Vault/**/*.published
+!AI_Employee_Vault/**/*.completed
+
+# But exclude sensitive vault files
+AI_Employee_Vault/.env
+AI_Employee_Vault/**/*.token
+AI_Employee_Vault/**/*.session
+AI_Employee_Vault/**/*.key
+AI_Employee_Vault/In_Progress/**/*.tmp
+
+# Work-zone specific rules
+# Cloud writes: Pending_Approval/, Reports/, Plans/, Needs_Action/
+# Local writes: Approved/, Done/, Dashboard.md, In_Progress/local/
+# Both can write: In_Progress/ (separate subdirs), Needs_Action/ (claim-by-move)
+
+# =============================================================================
+# INBOX AND PROCESSING FOLDERS
+# =============================================================================
+
+# Sync inbox structure
+inbox/
+Needs_Action/
+Plans/
+Reports/
+Done/
+
+# But exclude temporary processing files
+inbox/*.tmp
+Needs_Action/*.tmp
+
+# =============================================================================
+# MCP SERVERS
+# =============================================================================
+
+# Sync MCP server code
+mcp/
+
+# But exclude runtime artifacts
+mcp/**/__pycache__/
+mcp/**/.env
+mcp/**/*.log
+
+# =============================================================================
+# SCRIPTS
+# =============================================================================
+
+# Sync all scripts
+scripts/
+*.py
+*.sh
+*.js
+
+# But exclude runtime artifacts
+scripts/**/__pycache__/
+
+# =============================================================================
+# CONFIGURATION (Safe to sync)
+# =============================================================================
+
+# Config files (ensure no secrets in these)
+config.yaml
+Company_Handbook.md
+Dashboard.md
+GOLD_TIER_README.md
+SILVER_TIER_README.md
+README.md
+*.md
+
+# =============================================================================
+# ARCHIVE AND LARGE FILES
+# =============================================================================
+
+# Don't sync large archives
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+
+# Don't sync large data files (>10MB should use Git LFS)
+# *.csv  # Uncomment if you have large CSV files
+
+# =============================================================================
+# NOTES
+# =============================================================================
+# 
+# Sync Strategy:
+# - Cloud: Pulls every 2 minutes via cron
+# - Local: Pushes manually when ready
+# - Never commit .env, tokens, or sessions
+# - Logs are excluded (too large, may contain sensitive data)
+# - Runtime tracking files are local-only state
+#
+# To verify what will be committed:
+#   git status
+#   git add --dry-run .
+#
+# To see what's ignored:
+#   git status --ignored
+#
+# =============================================================================

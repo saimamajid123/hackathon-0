@@ -1,0 +1,16 @@
+{
+  "error_id": "ERR_20260330_010043_392511",
+  "timestamp": "2026-03-30T01:00:43.393446",
+  "error_type": "FileNotFoundError",
+  "error_message": "Cannot process test_file_to_quarantine.txt",
+  "source_file": "test_error_recovery.py",
+  "source_function": "test_file_quarantine",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\hacathon0\\.claude\\skills\\error-recovery\\test_error_recovery.py\", line 72, in test_file_quarantine\n    raise FileNotFoundError(f\"Cannot process {test_file}\")\nFileNotFoundError: Cannot process test_file_to_quarantine.txt\n",
+  "original_path": "test_file_to_quarantine.txt",
+  "moved_to": "AI_Employee_Vault\\Errors\\files\\ERR_20260330_010043_392511_test_file_to_quarantine.txt",
+  "retry_scheduled": true,
+  "retry_time": "2026-03-30T01:05:43.611756",
+  "retry_count": 1,
+  "resolved": false,
+  "resolved_at": null
+}

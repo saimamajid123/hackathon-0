@@ -1,0 +1,16 @@
+{
+  "error_id": "ERR_20260330_010043_233840",
+  "timestamp": "2026-03-30T01:00:43.249194",
+  "error_type": "ValueError",
+  "error_message": "Test error: This is a simulated failure",
+  "source_file": "test_error_recovery.py",
+  "source_function": "test_error_logging",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\hacathon0\\.claude\\skills\\error-recovery\\test_error_recovery.py\", line 44, in test_error_logging\n    raise ValueError(\"Test error: This is a simulated failure\")\nValueError: Test error: This is a simulated failure\n",
+  "original_path": "N/A",
+  "moved_to": "N/A",
+  "retry_scheduled": true,
+  "retry_time": "2026-03-30T01:05:43.254399",
+  "retry_count": 1,
+  "resolved": false,
+  "resolved_at": null
+}
